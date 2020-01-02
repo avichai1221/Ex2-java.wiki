@@ -1,4 +1,4 @@
-![](C:\Users\Avichai Israeli\Desktop)Welcome to the Ex2-java wiki!
+Welcome to the Ex2-java wiki!
 
 This project Dealing with the subject directed graphs and contains the classes NodeData, EdgeData, DGraph, Graph_Algo and Graph_GUI.
 
@@ -13,3 +13,5 @@ The class Graph_GUI that extends JFrame represent graphic interface.
 in this class you can display a graph, save it, run algorithms on it, and display their results.
 
 On WIKI you can read more detail about all the functions and algorithms that are within the above classs and also explanations about the data structure,display system and how to use the project,download and run.
+
+![](file:///C:/Users/Avichai%20Israeli/Desktop/ex.PNG)
