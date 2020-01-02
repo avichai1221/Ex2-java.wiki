@@ -1,4 +1,4 @@
-Welcome to the Ex2-java wiki!
+![](C:\Users\Avichai Israeli\Desktop)Welcome to the Ex2-java wiki!
 
 This project Dealing with the subject directed graphs and contains the classes NodeData, EdgeData, DGraph, Graph_Algo and Graph_GUI.
 
