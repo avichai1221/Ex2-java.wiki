@@ -14,4 +14,4 @@ in this class you can display a graph, save it, run algorithms on it, and displa
 
 On WIKI you can read more detail about all the functions and algorithms that are within the above classs and also explanations about the data structure,display system and how to use the project,download and run.
 
-![](file:///C:/Users/Avichai%20Israeli/Desktop/ex.PNG)
+![](https://lh3.googleusercontent.com/aTbwcczDo94FwKsZOprF6nP589A4v4wwvGFGmZ2J-aOiKm78emjRO5uJf9tVt-lfDAOx3g=s85)
