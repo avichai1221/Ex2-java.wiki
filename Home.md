@@ -22,9 +22,10 @@ Directed graph) and calculates a short path that passes through a set of nodes.
 
 
 The class Graph_GUI that extends JFrame represent graphic interface.
+in this class you can display a graph, save it, run all the algorithms that in the class Graph_Algo , and display their results on new window.
 
-in this class you can display a graph, save it, run algorithms on it, and display their results.
+You should always be responsible to entering proper values ​​otherwise an error will be show.
 
-On WIKI you can read more detail about all the functions and algorithms that are within the above classs and also explanations about the data structure,display system and how to use the project,download and run.
+For example, you can see the following image.
 
 ![](https://github.com/avichai1221/Ex2-java/blob/master/ex.PNG?raw=true)
