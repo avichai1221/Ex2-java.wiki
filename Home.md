@@ -15,6 +15,11 @@ You can also remove a node or edge from the collection, know how many nodes and 
 
 
 The class Graph_Algo that implements the interface Graph_Algorithms and represents a collection of algorithms on directedand and weighted graphs.
+this class contain a collection of algorithms that you can run on directed and weighted graphs.
+You can get your graph from a file and at the end also save it on a file.
+the  algorithms in this class is Short route calculation, tethering test (strong - of
+Directed graph) and calculates a short path that passes through a set of nodes.
+
 
 The class Graph_GUI that extends JFrame represent graphic interface.
 
